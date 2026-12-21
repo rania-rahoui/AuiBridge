@@ -1,0 +1,2106 @@
+[
+ {
+  "id": "ku",
+  "name": "Korea University",
+  "initials": "KU",
+  "city": "Seoul",
+  "country": "South Korea",
+  "region": "Asia",
+  "lang": "English and Korean",
+  "gpa": null,
+  "cost": [
+   4850,
+   3250,
+   450,
+   1600
+  ],
+  "programs": [
+   "Bilateral"
+  ],
+  "tier": "=",
+  "bx": {
+   "type": "full"
+  },
+  "tile": "#E3EFE7",
+  "focus": "Computer Science · Engineering · Business",
+  "url": "https://www.korea.edu",
+  "dl": {
+   "fall": [
+    [
+     5,
+     15,
+     0,
+     "Nomination by AUI and online application to Korea University",
+     "Korea University exchange fact sheet"
+    ],
+    [
+     7,
+     31,
+     0,
+     "Upload health insurance and remaining documents",
+     "Korea University exchange fact sheet"
+    ],
+    [
+     9,
+     1,
+     0,
+     "Fall semester starts (around)",
+     "Korea University academic calendar"
+    ]
+   ],
+   "spring": [
+    [
+     11,
+     15,
+     0,
+     "Nomination by AUI and online application to Korea University",
+     "Korea University exchange fact sheet"
+    ],
+    [
+     1,
+     31,
+     1,
+     "Upload health insurance and remaining documents",
+     "Korea University exchange fact sheet"
+    ],
+    [
+     3,
+     2,
+     1,
+     "Spring semester starts (around)",
+     "Korea University academic calendar"
+    ]
+   ]
+  },
+  "documents": [
+   "Official nomination by AUI OIP",
+   "Korea University online application",
+   "Official transcript in English",
+   "Copy of passport",
+   "Proof of English proficiency",
+   "Health insurance"
+  ],
+  "courses": [
+   {
+    "code": "COSE211",
+    "title": "Discrete Mathematics",
+    "credits": 3,
+    "syllabus": "Logic, sets, relations, functions, counting and graphs for computer science.",
+    "source_url": "https://info.korea.edu/en_info/under/data_course.do"
+   },
+   {
+    "code": "COSE213",
+    "title": "Data Structures",
+    "credits": 3,
+    "syllabus": "Stacks, queues, lists, trees, binary search trees, AVL trees, graphs and hashing, with implementation.",
+    "source_url": "https://info.korea.edu/en_info/under/data_course.do"
+   },
+   {
+    "code": "COSE214",
+    "title": "Algorithms",
+    "credits": 3,
+    "syllabus": "Design and analysis of algorithms: sorting, divide and conquer, dynamic programming, greedy methods, graph algorithms.",
+    "source_url": "https://info.korea.edu/en_info/under/data_course.do"
+   },
+   {
+    "code": "COSE222",
+    "title": "Computer Architecture",
+    "credits": 3,
+    "syllabus": "Structure and operating principles of computer hardware: instruction sets, processor design, pipelining, memory hierarchy.",
+    "source_url": "https://info.korea.edu/en_info/under/data_course.do"
+   },
+   {
+    "code": "COSE341",
+    "title": "Operating Systems",
+    "credits": 3,
+    "syllabus": "Processes and threads, scheduling, synchronization, deadlocks, memory management, virtual memory and file systems.",
+    "source_url": "https://info.korea.edu/en_info/under/data_course.do"
+   },
+   {
+    "code": "COSE342",
+    "title": "Computer Networks",
+    "credits": 3,
+    "syllabus": "Network layers, TCP/IP, routing, transport protocols and application protocols.",
+    "source_url": "https://info.korea.edu/en_info/under/data_course.do"
+   },
+   {
+    "code": "COSE361",
+    "title": "Artificial Intelligence",
+    "credits": 3,
+    "syllabus": "Search, knowledge representation, reasoning, and an introduction to machine learning.",
+    "source_url": "https://info.korea.edu/en_info/under/data_course.do"
+   },
+   {
+    "code": "COSE362",
+    "title": "Machine Learning",
+    "credits": 3,
+    "syllabus": "Supervised and unsupervised learning, model evaluation and common learning algorithms.",
+    "source_url": "https://info.korea.edu/en_info/under/data_course.do"
+   },
+   {
+    "code": "COSE371",
+    "title": "Databases",
+    "credits": 3,
+    "syllabus": "Relational model, SQL, database design and normalization, transactions and indexing.",
+    "source_url": "https://info.korea.edu/en_info/under/data_course.do"
+   },
+   {
+    "code": "COSE382",
+    "title": "Probability and Random Processes",
+    "credits": 3,
+    "syllabus": "Probability, random variables, distributions, expectation and random processes.",
+    "source_url": "https://info.korea.edu/en_info/under/data_course.do"
+   },
+   {
+    "code": "BUSS152",
+    "title": "Principles of Accounting",
+    "credits": 3,
+    "syllabus": "Basic financial accounting: recording transactions and preparing financial statements.",
+    "source_url": "https://biz.korea.ac.kr/eng/news/notice_view.html?no=2998&page=1"
+   },
+   {
+    "code": "BUSS213",
+    "title": "Intermediate Accounting I",
+    "credits": 3,
+    "syllabus": "Financial reporting in more depth, after Principles of Accounting.",
+    "source_url": "https://biz.korea.ac.kr/eng/news/notice_view.html?no=2998&page=1"
+   },
+   {
+    "code": "BUSS238",
+    "title": "Advertising Management",
+    "credits": 3,
+    "syllabus": "Planning and managing advertising campaigns.",
+    "source_url": "https://students.marshall.usc.edu/current-students/international-programs/international-exchange-program/outgoing-students/korea-university-business-school"
+   },
+   {
+    "code": "BUSS252",
+    "title": "Marketing Research",
+    "credits": 3,
+    "syllabus": "Research methods for marketing decisions: surveys, data collection and analysis.",
+    "source_url": "https://students.marshall.usc.edu/current-students/international-programs/international-exchange-program/outgoing-students/korea-university-business-school"
+   },
+   {
+    "code": "BUSS340",
+    "title": "International Marketing Management",
+    "credits": 3,
+    "syllabus": "Marketing strategy across countries and cultures.",
+    "source_url": "https://students.marshall.usc.edu/current-students/international-programs/international-exchange-program/outgoing-students/korea-university-business-school"
+   },
+   {
+    "code": "BUSS342",
+    "title": "Consumer Behaviour",
+    "credits": 3,
+    "syllabus": "How consumers make buying decisions and what influences them.",
+    "source_url": "https://students.marshall.usc.edu/current-students/international-programs/international-exchange-program/outgoing-students/korea-university-business-school"
+   },
+   {
+    "code": "BUSS454",
+    "title": "Product and Brand Management",
+    "credits": 3,
+    "syllabus": "Managing products and building brands.",
+    "source_url": "https://students.marshall.usc.edu/current-students/international-programs/international-exchange-program/outgoing-students/korea-university-business-school"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.mcgill.ca/mcgillabroad/go-abroad/steps/destinations/ku",
+    "title": "Korea University fact sheet (semesters, language)"
+   },
+   {
+    "url": "https://info.korea.edu/en_info/under/data_course.do",
+    "title": "Korea University College of Informatics course list"
+   },
+   {
+    "url": "https://biz.korea.ac.kr/eng/news/notice_view.html?no=2998&page=1",
+    "title": "Korea University Business School course registration notice"
+   },
+   {
+    "url": "https://students.marshall.usc.edu/current-students/international-programs/international-exchange-program/outgoing-students/korea-university-business-school",
+    "title": "USC Marshall page on KUBS exchange courses"
+   },
+   {
+    "kind": "cost",
+    "note": "Rough estimate by the AUIBridge team (no official figure found yet)",
+    "totalOnly": false
+   }
+  ]
+ },
+ {
+  "id": "uc3m",
+  "name": "Universidad Carlos III de Madrid",
+  "initials": "UC",
+  "city": "Madrid",
+  "country": "Spain",
+  "region": "Europe",
+  "lang": "Spanish and English",
+  "gpa": null,
+  "cost": [
+   5400,
+   2700,
+   300,
+   1600
+  ],
+  "programs": [
+   "Bilateral"
+  ],
+  "tier": "=",
+  "bx": {
+   "type": "full"
+  },
+  "tile": "#F6EFD9",
+  "focus": "Computer Science · Engineering · Business · Social sciences",
+  "url": "https://www.uc3m.es",
+  "dl": {
+   "fall": [
+    [
+     5,
+     16,
+     0,
+     "Nomination and online application to UC3M (window opens mid-March)",
+     "UC3M fact sheet"
+    ],
+    [
+     6,
+     16,
+     0,
+     "Acceptance letter arrives (by)",
+     "UC3M admission page"
+    ],
+    [
+     7,
+     20,
+     0,
+     "Upload your documents on SIGMA",
+     "UC3M admission page"
+    ],
+    [
+     9,
+     7,
+     0,
+     "Fall semester starts (around)",
+     "UC3M academic calendar"
+    ]
+   ],
+   "spring": [
+    [
+     11,
+     5,
+     0,
+     "Nomination and online application to UC3M (window opens October 1)",
+     "UC3M fact sheet"
+    ],
+    [
+     12,
+     1,
+     0,
+     "Acceptance letter arrives (by)",
+     "UC3M admission page"
+    ],
+    [
+     1,
+     24,
+     1,
+     "Upload your documents on SIGMA",
+     "UC3M admission page"
+    ],
+    [
+     1,
+     26,
+     1,
+     "Spring semester starts (around)",
+     "UC3M academic calendar"
+    ]
+   ]
+  },
+  "documents": [
+   "Official nomination by AUI OIP",
+   "UC3M online application",
+   "Learning agreement",
+   "Copy of passport",
+   "Health insurance",
+   "Spanish student visa"
+  ],
+  "courses": [
+   {
+    "code": "",
+    "title": "Data Structures",
+    "credits": 6,
+    "syllabus": "Lists, stacks, queues, trees, graphs and hashing, and the algorithms that use them.",
+    "source_url": "https://www.uc3m.es/ss/Satellite/Grado/en/Detalle/Estudio_C/1371212562160/1371212987094/Bachelor_s_Degree_in_Computer_Science_and_Engineering"
+   },
+   {
+    "code": "",
+    "title": "Computer Structure",
+    "credits": 6,
+    "syllabus": "How a computer works: data representation, assembly language, processor and memory.",
+    "source_url": "https://www.uc3m.es/ss/Satellite/Grado/en/Detalle/Estudio_C/1371212562160/1371212987094/Bachelor_s_Degree_in_Computer_Science_and_Engineering"
+   },
+   {
+    "code": "",
+    "title": "Software Engineering",
+    "credits": 6,
+    "syllabus": "Software process, requirements, design, modeling and testing of software systems.",
+    "source_url": "https://www.uc3m.es/ss/Satellite/Grado/en/Detalle/Estudio_C/1371212562160/1371212987094/Bachelor_s_Degree_in_Computer_Science_and_Engineering"
+   },
+   {
+    "code": "",
+    "title": "Files and Data Bases",
+    "credits": 6,
+    "syllabus": "File organization, relational databases, database design and SQL.",
+    "source_url": "https://www.uc3m.es/ss/Satellite/Grado/en/Detalle/Estudio_C/1371212562160/1371212987094/Bachelor_s_Degree_in_Computer_Science_and_Engineering"
+   },
+   {
+    "code": "",
+    "title": "Artificial Intelligence",
+    "credits": 6,
+    "syllabus": "Search, knowledge representation, planning and an introduction to machine learning.",
+    "source_url": "https://www.uc3m.es/ss/Satellite/Grado/en/Detalle/Estudio_C/1371212562160/1371212987094/Bachelor_s_Degree_in_Computer_Science_and_Engineering"
+   },
+   {
+    "code": "",
+    "title": "Software Development",
+    "credits": 6,
+    "syllabus": "Building software in teams: object-oriented design, development tools and testing.",
+    "source_url": "https://www.uc3m.es/ss/Satellite/Grado/en/Detalle/Estudio_C/1371212562160/1371212987094/Bachelor_s_Degree_in_Computer_Science_and_Engineering"
+   },
+   {
+    "code": "",
+    "title": "Operating Systems",
+    "credits": 6,
+    "syllabus": "Processes, threads, scheduling, synchronization, memory management and file systems.",
+    "source_url": "https://www.uc3m.es/ss/Satellite/Grado/en/Detalle/Estudio_C/1371212562160/1371212987094/Bachelor_s_Degree_in_Computer_Science_and_Engineering"
+   },
+   {
+    "code": "",
+    "title": "Introduction to Business Management",
+    "credits": 6,
+    "syllabus": "Basic concepts of how companies are organized and managed.",
+    "source_url": "https://www.uc3m.es/ss/Satellite/Grado/en/Detalle/Estudio_C/1371212562160/1371212987094/Bachelor_s_Degree_in_Computer_Science_and_Engineering"
+   },
+   {
+    "code": "",
+    "title": "Introduction to Business Administration",
+    "credits": 6,
+    "syllabus": "How firms are organized and managed: the main business functions.",
+    "source_url": "https://uc3m.es/bachelor-degree/business-administration"
+   },
+   {
+    "code": "",
+    "title": "Principles of Economics",
+    "credits": 6,
+    "syllabus": "Basic micro and macroeconomics: markets, prices and the economy.",
+    "source_url": "https://uc3m.es/bachelor-degree/business-administration"
+   },
+   {
+    "code": "",
+    "title": "Accounting Introduction",
+    "credits": 6,
+    "syllabus": "Basic accounting: transactions, the balance sheet and the income statement.",
+    "source_url": "https://uc3m.es/bachelor-degree/business-administration"
+   },
+   {
+    "code": "",
+    "title": "Marketing",
+    "credits": 6,
+    "syllabus": "Marketing concepts: markets, consumers, product, price, distribution and promotion.",
+    "source_url": "https://uc3m.es/bachelor-degree/business-administration"
+   },
+   {
+    "code": "",
+    "title": "Organization Behaviour",
+    "credits": 6,
+    "syllabus": "How people and groups behave in organizations: motivation, leadership and teams.",
+    "source_url": "https://uc3m.es/bachelor-degree/business-administration"
+   },
+   {
+    "code": "",
+    "title": "Financial Accounting Management",
+    "credits": 6,
+    "syllabus": "Preparing and analyzing a company's financial accounts.",
+    "source_url": "https://uc3m.es/bachelor-degree/business-administration"
+   },
+   {
+    "code": "",
+    "title": "Human resource management",
+    "credits": 6,
+    "syllabus": "Recruiting, training, evaluating and paying employees.",
+    "source_url": "https://www.uc3m.es/bachelor-degree/international-studies-business"
+   },
+   {
+    "code": "",
+    "title": "Digital Marketing",
+    "credits": 6,
+    "syllabus": "Online marketing channels, social media and digital campaigns.",
+    "source_url": "https://www.uc3m.es/bachelor-degree/international-studies-business"
+   },
+   {
+    "code": "",
+    "title": "Entrepreneurship and small business management",
+    "credits": 6,
+    "syllabus": "Starting and running a small business.",
+    "source_url": "https://www.uc3m.es/bachelor-degree/international-studies-business"
+   },
+   {
+    "code": "",
+    "title": "Strategic Management",
+    "credits": 6,
+    "syllabus": "How firms choose and carry out their competitive strategy.",
+    "source_url": "https://www.uc3m.es/bachelor-degree/international-studies-business"
+   },
+   {
+    "code": "",
+    "title": "Communication theory",
+    "credits": 6,
+    "syllabus": "Main theories and models of human and mass communication.",
+    "source_url": "https://www.uc3m.es/ss/Satellite/Grado/en/Detalle/Estudio_C/1428663141399/1371251145879/Bachelor_in_Journalism"
+   },
+   {
+    "code": "",
+    "title": "Introduction to communication and media studies",
+    "credits": 6,
+    "syllabus": "How media work and their role in society.",
+    "source_url": "https://uc3m.es/bachelor-degree/journalism-film-tv-media?d=Desktop"
+   },
+   {
+    "code": "",
+    "title": "Introduction to Sociology",
+    "credits": 6,
+    "syllabus": "Basic sociological concepts: society, culture, groups and social change.",
+    "source_url": "https://uc3m.es/bachelor-degree/sociology"
+   },
+   {
+    "code": "",
+    "title": "Introduction to Politics",
+    "credits": 6,
+    "syllabus": "Basic concepts of political science: power, the state and political systems.",
+    "source_url": "https://uc3m.es/bachelor-degree/sociology"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.uc3m.es/ss/Satellite/Grado/en/Detalle/Estudio_C/1371212562160/1371212987094/Bachelor_s_Degree_in_Computer_Science_and_Engineering",
+    "title": "UC3M Bachelor in Computer Science and Engineering (courses)"
+   },
+   {
+    "url": "https://uc3m.es/bachelor-degree/business-administration",
+    "title": "UC3M Bachelor in Business Administration"
+   },
+   {
+    "url": "https://www.uc3m.es/bachelor-degree/international-studies-business",
+    "title": "UC3M Dual Bachelor in International Studies and Business Administration"
+   },
+   {
+    "url": "https://www.uc3m.es/ss/Satellite/Grado/en/Detalle/Estudio_C/1428663141399/1371251145879/Bachelor_in_Journalism",
+    "title": "UC3M Bachelor in Journalism"
+   },
+   {
+    "url": "https://uc3m.es/bachelor-degree/sociology",
+    "title": "UC3M Bachelor in Sociology"
+   },
+   {
+    "kind": "cost",
+    "note": "Rough estimate by the AUIBridge team (no official figure found yet)",
+    "totalOnly": false
+   }
+  ]
+ },
+ {
+  "id": "tum",
+  "name": "Technical University of Munich",
+  "initials": "TU",
+  "city": "Munich",
+  "country": "Germany",
+  "region": "Europe",
+  "lang": "English and German",
+  "gpa": null,
+  "cost": [
+   7000,
+   3000,
+   550,
+   1600
+  ],
+  "programs": [
+   "Bilateral"
+  ],
+  "tier": "=",
+  "bx": {
+   "type": "full"
+  },
+  "tile": "#E4ECF5",
+  "focus": "Informatics · Engineering · Management",
+  "url": "https://www.tum.de",
+  "dl": {
+   "fall": [
+    [
+     3,
+     15,
+     0,
+     "Nomination and application period opens (winter semester)",
+     "TUM fact sheet for exchange students"
+    ],
+    [
+     5,
+     15,
+     0,
+     "Nomination and application deadline (winter semester)",
+     "TUM CIT Informatics, exchange application"
+    ],
+    [
+     10,
+     1,
+     0,
+     "Winter semester starts",
+     "TUM CIT incoming exchange students"
+    ]
+   ],
+   "spring": [
+    [
+     9,
+     15,
+     0,
+     "Nomination and application period opens (summer semester)",
+     "TUM fact sheet for exchange students"
+    ],
+    [
+     10,
+     31,
+     0,
+     "Nomination and application deadline (summer semester)",
+     "TUM CIT Informatics, exchange application"
+    ],
+    [
+     4,
+     1,
+     1,
+     "Summer semester starts",
+     "TUM CIT incoming exchange students"
+    ]
+   ]
+  },
+  "documents": [
+   "E-nomination by AUI OIP",
+   "TUM online application",
+   "Transcript of records",
+   "Language certificate (English or German)",
+   "Learning agreement"
+  ],
+  "courses": [
+   {
+    "code": "IN0001",
+    "title": "Introduction to Informatics",
+    "credits": 6,
+    "syllabus": "Basic concepts of computer science and programming.",
+    "source_url": "https://www.cit.tum.de/en/cit/international/studies/incoming/informatics"
+   },
+   {
+    "code": "IN0004",
+    "title": "Introduction to Computer Architecture",
+    "credits": 8,
+    "syllabus": "Data representation, processor architecture, assembly programming and memory.",
+    "source_url": "https://www.cit.tum.de/en/cit/international/studies/incoming/informatics"
+   },
+   {
+    "code": "IN0006",
+    "title": "Introduction to Software Engineering",
+    "credits": 6,
+    "syllabus": "Software process, requirements, modeling with UML, design patterns and testing.",
+    "source_url": "https://www.cit.tum.de/en/cit/international/studies/incoming/informatics"
+   },
+   {
+    "code": "IN0007",
+    "title": "Fundamentals of Algorithms and Data Structures",
+    "credits": 6,
+    "syllabus": "Sorting, searching, lists, trees, hashing, graphs and complexity analysis.",
+    "source_url": "https://www.cit.tum.de/en/cit/international/studies/incoming/informatics"
+   },
+   {
+    "code": "IN0008",
+    "title": "Fundamentals of Databases",
+    "credits": 6,
+    "syllabus": "Relational model, SQL, ER modeling, normalization, transactions.",
+    "source_url": "https://www.cit.tum.de/en/cit/international/studies/incoming/informatics"
+   },
+   {
+    "code": "IN0009",
+    "title": "Basic Principles: Operating Systems and System Software",
+    "credits": 5,
+    "syllabus": "Processes, threads, scheduling, synchronization, memory management, file systems.",
+    "source_url": "https://www.cit.tum.de/en/cit/international/studies/incoming/informatics"
+   },
+   {
+    "code": "IN0010",
+    "title": "Introduction to Computer Networking and Distributed Systems",
+    "credits": 6,
+    "syllabus": "Network layers, Internet protocols, routing and distributed systems basics.",
+    "source_url": "https://www.cit.tum.de/en/cit/international/studies/incoming/informatics"
+   },
+   {
+    "code": "IN0011",
+    "title": "Introduction to Theory of Computation",
+    "credits": 8,
+    "syllabus": "Automata, formal languages, computability and complexity.",
+    "source_url": "https://www.cit.tum.de/en/cit/international/studies/incoming/informatics"
+   },
+   {
+    "code": "IN0042",
+    "title": "IT Security",
+    "credits": 5,
+    "syllabus": "Security goals, cryptography, authentication, network and system security.",
+    "source_url": "https://www.cit.tum.de/en/cit/international/studies/incoming/informatics"
+   },
+   {
+    "code": "WI001057_E",
+    "title": "Cost Accounting",
+    "credits": null,
+    "syllabus": "Cost types, cost centers and product costing for management decisions.",
+    "source_url": "https://mgt.tum.de/fileadmin/user_upload/Modulehandbook_BMT_M.pdf"
+   },
+   {
+    "code": "WI000820",
+    "title": "Marketing and Innovation Management",
+    "credits": null,
+    "syllabus": "Marketing basics and how firms manage innovation and new products.",
+    "source_url": "https://mgt.tum.de/fileadmin/user_upload/Modulehandbook_BMT_M.pdf"
+   },
+   {
+    "code": "WI000261",
+    "title": "Empirical Research Methods",
+    "credits": null,
+    "syllabus": "Research design, data collection and statistical analysis for management research.",
+    "source_url": "https://mgt.tum.de/fileadmin/user_upload/Modulehandbook_BMT_M.pdf"
+   },
+   {
+    "code": "",
+    "title": "Investment and Financial Management",
+    "credits": null,
+    "syllabus": "Investment decisions, valuation and company financing.",
+    "source_url": "https://mgt.tum.de/fileadmin/user_upload/Modulehandbook_BMT_M.pdf"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://wur.nl/en/show/tum-fact-sheet.htm",
+    "title": "TUM fact sheet (nomination and application periods)"
+   },
+   {
+    "url": "https://www.cit.tum.de/en/cit/international/studies/incoming/informatics",
+    "title": "TUM CIT Informatics: incoming exchange students"
+   },
+   {
+    "url": "https://vuenc.github.io/TUM-Master-Informatics-Offered-Lectures/bachelor-informatics-all.html",
+    "title": "TUM Bachelor Informatics modules (codes and credits)"
+   },
+   {
+    "url": "https://mgt.tum.de/fileadmin/user_upload/Modulehandbook_BMT_M.pdf",
+    "title": "TUM School of Management module catalog (B.Sc. Management and Technology)"
+   },
+   {
+    "kind": "cost",
+    "note": "Rough estimate by the AUIBridge team (no official figure found yet)",
+    "totalOnly": false
+   }
+  ]
+ },
+ {
+  "id": "utaustin",
+  "name": "University of Texas at Austin",
+  "initials": "UT",
+  "city": "Austin",
+  "country": "United States",
+  "region": "North America",
+  "lang": "English",
+  "gpa": null,
+  "cost": [
+   17050,
+   0,
+   0,
+   0
+  ],
+  "programs": [
+   "Bilateral"
+  ],
+  "tier": "=",
+  "bx": {
+   "type": "full"
+  },
+  "tile": "#F5ECE0",
+  "focus": "Computer Science · Business · Engineering",
+  "url": "https://www.utexas.edu",
+  "dl": {
+   "fall": [
+    [
+     2,
+     15,
+     0,
+     "Nomination period ends (fall)",
+     "UT Austin fact sheet for exchange coordinators"
+    ],
+    [
+     3,
+     1,
+     0,
+     "Exchange admission application due (fall)",
+     "UT Austin exchange application process"
+    ]
+   ],
+   "spring": [
+    [
+     8,
+     15,
+     0,
+     "Nomination period ends (spring)",
+     "UT Austin fact sheet for exchange coordinators"
+    ],
+    [
+     9,
+     1,
+     0,
+     "Exchange admission application due (spring)",
+     "UT Austin exchange application process"
+    ]
+   ]
+  },
+  "documents": [
+   "Nomination by AUI OIP",
+   "UT Austin exchange admission application",
+   "myIO e-forms (biographical information)",
+   "Proof of funds (at least $8,540 per semester)",
+   "Health insurance"
+  ],
+  "courses": [
+   {
+    "code": "C S 312",
+    "title": "Introduction to Programming",
+    "credits": 3,
+    "syllabus": "Structured programming, procedures, data structures, informal reasoning and testing.",
+    "source_url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf"
+   },
+   {
+    "code": "C S 314",
+    "title": "Data Structures",
+    "credits": 3,
+    "syllabus": "Specifications, unit testing, canonical data structures, algorithm analysis, assertions and invariants.",
+    "source_url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf"
+   },
+   {
+    "code": "C S 429",
+    "title": "Computer Organization and Architecture",
+    "credits": 4,
+    "syllabus": "Digital logic up to the hardware/software interface, pipelining and caching.",
+    "source_url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf"
+   },
+   {
+    "code": "C S 439",
+    "title": "Principles of Computer Systems",
+    "credits": 4,
+    "syllabus": "Threads, virtual memory, protection and I/O on real hardware, multithreaded programming and operating system work.",
+    "source_url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf"
+   },
+   {
+    "code": "C S 331",
+    "title": "Algorithms and Complexity",
+    "credits": 3,
+    "syllabus": "Divide and conquer, dynamic programming, greedy methods, NP-completeness and approximation.",
+    "source_url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf"
+   },
+   {
+    "code": "C S 345",
+    "title": "Programming Languages",
+    "credits": 3,
+    "syllabus": "Core language concepts: functional, object-oriented, concurrent and logic programming.",
+    "source_url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf"
+   },
+   {
+    "code": "C S 347",
+    "title": "Data Management",
+    "credits": 3,
+    "syllabus": "Database design and implementation: data models, query processing, concurrency, crash recovery, distributed databases.",
+    "source_url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf"
+   },
+   {
+    "code": "C S 373",
+    "title": "Software Engineering",
+    "credits": 3,
+    "syllabus": "Knowledge, techniques and theories used to design and develop large software systems.",
+    "source_url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf"
+   },
+   {
+    "code": "C S 343",
+    "title": "Artificial Intelligence",
+    "credits": 3,
+    "syllabus": "Search, knowledge representation, probabilistic reasoning, learning, planning, language and vision, with programming projects.",
+    "source_url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf"
+   },
+   {
+    "code": "C S 356",
+    "title": "Computer Networks",
+    "credits": 3,
+    "syllabus": "Introduction to computer networks with an emphasis on the Internet.",
+    "source_url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf"
+   },
+   {
+    "code": "C S 361",
+    "title": "Introduction to Computer Security",
+    "credits": 3,
+    "syllabus": "Threats to confidentiality, integrity and availability in real systems.",
+    "source_url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf"
+   },
+   {
+    "code": "C S 371P",
+    "title": "Object-Oriented Programming",
+    "credits": 3,
+    "syllabus": "Class derivation, inheritance and dynamic polymorphism applied to software development.",
+    "source_url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf"
+   },
+   {
+    "code": "MKT 320F",
+    "title": "Foundations of Marketing",
+    "credits": 3,
+    "syllabus": "Basic marketing concepts: developing marketing strategy and the role of marketing in the firm. For non-business majors.",
+    "source_url": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/mkt/mkt.pdf"
+   },
+   {
+    "code": "FIN 320F",
+    "title": "Foundations of Finance",
+    "credits": 3,
+    "syllabus": "Financial management: planning, financial intermediaries, securities markets, assets, debt and capital structure. For non-business majors.",
+    "source_url": "https://catalog.utexas.edu/general-information/coursesatoz/fin/fin.pdf"
+   },
+   {
+    "code": "FIN 357",
+    "title": "Business Finance",
+    "credits": 3,
+    "syllabus": "Concepts and analytical techniques for solving financial management problems.",
+    "source_url": "https://www.mccombs.utexas.edu/faculty-research/departments/finance/courses/"
+   },
+   {
+    "code": "PSY 301",
+    "title": "Introduction to Psychology",
+    "credits": 3,
+    "syllabus": "Basic problems and principles of human experience and behavior.",
+    "source_url": "https://catalog.utexas.edu/archive/2021-22/general-information/coursesatoz/psy"
+   },
+   {
+    "code": "PSY 305",
+    "title": "Introduction to Cognitive Psychology",
+    "credits": 3,
+    "syllabus": "How people perceive, act, communicate and reason.",
+    "source_url": "https://catalog.utexas.edu/archive/2021-22/general-information/coursesatoz/psy"
+   },
+   {
+    "code": "PSY 319K",
+    "title": "Social Psychology",
+    "credits": 3,
+    "syllabus": "How people think about, influence and relate to one another.",
+    "source_url": "https://catalog.utexas.edu/archive/2021-22/general-information/coursesatoz/psy"
+   },
+   {
+    "code": "CMS 306M",
+    "title": "Professional Communication Skills",
+    "credits": 3,
+    "syllabus": "Communication skills for professional settings.",
+    "source_url": "https://catalog.utexas.edu/courses/cms/"
+   },
+   {
+    "code": "CMS 313M",
+    "title": "Organizational Communication",
+    "credits": 3,
+    "syllabus": "Communication processes within government, private and volunteer organizations.",
+    "source_url": "https://catalog.utexas.edu/courses/cms/"
+   },
+   {
+    "code": "CMS 314L",
+    "title": "Language, Communication, and Culture",
+    "credits": 3,
+    "syllabus": "The role of language in communication and culture.",
+    "source_url": "https://catalog.utexas.edu/courses/cms/"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://global.utexas.edu/isss/student-exchange/coordinators",
+    "title": "UT Austin fact sheet for exchange coordinators"
+   },
+   {
+    "url": "https://global.utexas.edu/isss/student-exchange/apply",
+    "title": "UT Austin exchange application process"
+   },
+   {
+    "url": "https://global.utexas.edu/isss/advising-services/student-exchange-program/accessing-myio",
+    "title": "UT Austin: minimum cost of living ($8,540 per semester)"
+   },
+   {
+    "url": "https://catalog.utexas.edu/courses/c_s/c_s.pdf",
+    "title": "UT Austin course catalog: Computer Science"
+   },
+   {
+    "url": "https://catalog.utexas.edu/archive/2025-26/general-information/coursesatoz/mkt/mkt.pdf",
+    "title": "UT Austin catalog: Marketing courses"
+   },
+   {
+    "url": "https://catalog.utexas.edu/general-information/coursesatoz/fin/fin.pdf",
+    "title": "UT Austin catalog: Finance courses"
+   },
+   {
+    "url": "https://catalog.utexas.edu/archive/2021-22/general-information/coursesatoz/psy",
+    "title": "UT Austin catalog: Psychology courses"
+   },
+   {
+    "url": "https://catalog.utexas.edu/courses/cms/",
+    "title": "UT Austin catalog: Communication Studies courses"
+   },
+   {
+    "kind": "cost",
+    "note": "Official minimum from UT Austin: $8,540 per semester (about 17,000 MAD a month), all costs included",
+    "totalOnly": true
+   }
+  ]
+ },
+ {
+  "id": "montana",
+  "name": "Montana State University",
+  "initials": "MS",
+  "city": "Bozeman",
+  "country": "United States",
+  "region": "North America",
+  "lang": "English",
+  "gpa": null,
+  "cost": [
+   8100,
+   3800,
+   300,
+   1600
+  ],
+  "programs": [
+   "Bilateral"
+  ],
+  "tier": "=",
+  "bx": {
+   "type": "full"
+  },
+  "tile": "#F6EFD9",
+  "focus": "Computer Science · Engineering · Business",
+  "url": "https://www.montana.edu",
+  "dl": null,
+  "documents": [],
+  "courses": [
+   {
+    "code": "CSCI 232",
+    "title": "Data Structures and Algorithms",
+    "credits": 4,
+    "syllabus": "Advanced data structures and programming techniques and their use in problem solving.",
+    "source_url": "https://catalog.montana.edu/coursedescriptions/csci"
+   },
+   {
+    "code": "CSCI 305",
+    "title": "Concepts of Programming Languages",
+    "credits": 3,
+    "syllabus": "Programming language concepts and paradigms.",
+    "source_url": "https://www.cs.montana.edu/forms/2026-2027-advising/2026-cspr.html"
+   },
+   {
+    "code": "ESOF 322",
+    "title": "Software Engineering",
+    "credits": 3,
+    "syllabus": "Software development process, requirements, design and testing.",
+    "source_url": "https://www.cs.montana.edu/forms/2026-2027-advising/2026-cspr.html"
+   },
+   {
+    "code": "CSCI 331",
+    "title": "Web Development",
+    "credits": 3,
+    "syllabus": "Full stack web development: HTML, CSS, JavaScript, data storage, server side programming and frameworks.",
+    "source_url": "https://catalog.montana.edu/coursedescriptions/csci"
+   },
+   {
+    "code": "CSCI 347",
+    "title": "Data Mining",
+    "credits": 3,
+    "syllabus": "Finding patterns in data sets with data mining techniques.",
+    "source_url": "https://www.cs.montana.edu/forms/2026-2027-advising/2026-cspr.html"
+   },
+   {
+    "code": "CSCI 440",
+    "title": "Database Systems",
+    "credits": 3,
+    "syllabus": "Relational databases, SQL and database design.",
+    "source_url": "https://www.cs.montana.edu/forms/2026-2027-advising/2026-cspr.html"
+   },
+   {
+    "code": "CSCI 446",
+    "title": "Artificial Intelligence",
+    "credits": 3,
+    "syllabus": "Search, reasoning and an introduction to machine learning.",
+    "source_url": "https://www.cs.montana.edu/forms/2026-2027-advising/2026-cspr.html"
+   },
+   {
+    "code": "CSCI 447",
+    "title": "Machine Learning",
+    "credits": 3,
+    "syllabus": "Learning algorithms and their evaluation.",
+    "source_url": "https://www.cs.montana.edu/forms/2026-2027-advising/2026-cspr.html"
+   },
+   {
+    "code": "CSCI 460",
+    "title": "Operating Systems",
+    "credits": 3,
+    "syllabus": "Processes, scheduling, concurrency, memory and file systems.",
+    "source_url": "https://www.cs.montana.edu/forms/2026-2027-advising/2026-cspr.html"
+   },
+   {
+    "code": "CSCI 466",
+    "title": "Networks",
+    "credits": 3,
+    "syllabus": "Computer network architecture and protocols.",
+    "source_url": "https://www.cs.montana.edu/forms/2026-2027-advising/2026-cspr.html"
+   },
+   {
+    "code": "CSCI 476",
+    "title": "Computer Security",
+    "credits": 3,
+    "syllabus": "Principles of computer security and secure systems.",
+    "source_url": "https://www.cs.montana.edu/forms/2026-2027-advising/2026-cspr.html"
+   },
+   {
+    "code": "ACTG 201",
+    "title": "Principles of Financial Accounting",
+    "credits": 3,
+    "syllabus": "Recording transactions and preparing financial statements.",
+    "source_url": "https://catalog.montana.edu/undergraduate/business/management/management.pdf"
+   },
+   {
+    "code": "ACTG 202",
+    "title": "Principles of Managerial Accounting",
+    "credits": 3,
+    "syllabus": "Using accounting information for planning, control and decisions inside a firm.",
+    "source_url": "https://catalog.montana.edu/undergraduate/business/management/management.pdf"
+   },
+   {
+    "code": "BFIN 322",
+    "title": "Business Finance",
+    "credits": 3,
+    "syllabus": "Principles of finance applied to business and personal financial decisions.",
+    "source_url": "https://catalog.montana.edu/coursedescriptions/bfin"
+   },
+   {
+    "code": "BMKT 325",
+    "title": "Principles of Marketing",
+    "credits": 3,
+    "syllabus": "Product, price, distribution and promotion decisions in marketing.",
+    "source_url": "https://catalog.montana.edu/undergraduate/business/management/management.pdf"
+   },
+   {
+    "code": "BMKT 342R",
+    "title": "Marketing Research",
+    "credits": 3,
+    "syllabus": "Applying scientific research methods to marketing problems.",
+    "source_url": "https://catalog.montana.edu/coursedescriptions/bmkt/"
+   },
+   {
+    "code": "BMGT 335",
+    "title": "Management and Organization",
+    "credits": 3,
+    "syllabus": "How organizations are managed: planning, organizing, leading and controlling.",
+    "source_url": "https://catalog.montana.edu/undergraduate/business/management/management.pdf"
+   },
+   {
+    "code": "BMGT 322",
+    "title": "Operations Management",
+    "credits": 3,
+    "syllabus": "Managing production and service operations.",
+    "source_url": "https://catalog.montana.edu/undergraduate/business/management/management.pdf"
+   },
+   {
+    "code": "BMGT 329",
+    "title": "Human Resource Management",
+    "credits": 3,
+    "syllabus": "Recruiting, developing and managing employees.",
+    "source_url": "https://catalog.montana.edu/undergraduate/business/management/management.pdf"
+   },
+   {
+    "code": "BMGT 205",
+    "title": "Professional Business Communication",
+    "credits": 3,
+    "syllabus": "Writing and speaking in business settings.",
+    "source_url": "https://catalog.montana.edu/coursedescriptions/bmgt"
+   },
+   {
+    "code": "PSYX 100IS",
+    "title": "Introduction to Psychology",
+    "credits": 4,
+    "syllabus": "Introductory survey of psychology, with a lab.",
+    "source_url": "https://catalog.montana.edu/coursedescriptions/psyx/"
+   },
+   {
+    "code": "COMX 111US",
+    "title": "Intro to Public Speaking",
+    "credits": 3,
+    "syllabus": "Preparing and delivering speeches.",
+    "source_url": "https://www.montana.edu/advising/toolkitresources/spring-core-courses.html"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://catalog.montana.edu/coursedescriptions/csci",
+    "title": "Montana State University catalog: CSCI courses"
+   },
+   {
+    "url": "https://www.cs.montana.edu/forms/2026-2027-advising/2026-cspr.html",
+    "title": "Montana State CS degree worksheet 2026-2027 (course list)"
+   },
+   {
+    "url": "https://catalog.montana.edu/undergraduate/business/management/management.pdf",
+    "title": "Montana State catalog: Management B.S."
+   },
+   {
+    "url": "https://catalog.montana.edu/coursedescriptions/bfin",
+    "title": "Montana State catalog: Business Finance courses"
+   },
+   {
+    "url": "https://catalog.montana.edu/coursedescriptions/bmkt/",
+    "title": "Montana State catalog: Marketing courses"
+   },
+   {
+    "url": "https://catalog.montana.edu/coursedescriptions/psyx/",
+    "title": "Montana State catalog: Psychology courses"
+   },
+   {
+    "url": "https://www.montana.edu/advising/toolkitresources/spring-core-courses.html",
+    "title": "Montana State core courses list"
+   },
+   {
+    "kind": "cost",
+    "note": "Rough estimate by the AUIBridge team (no official figure found yet)",
+    "totalOnly": false
+   }
+  ]
+ },
+ {
+  "id": "wvu",
+  "name": "West Virginia University",
+  "initials": "WV",
+  "city": "Morgantown",
+  "country": "United States",
+  "region": "North America",
+  "lang": "English",
+  "gpa": null,
+  "cost": [
+   7000,
+   3800,
+   300,
+   1600
+  ],
+  "programs": [
+   "Bilateral"
+  ],
+  "tier": "=",
+  "bx": {
+   "type": "full"
+  },
+  "tile": "#E4ECF5",
+  "focus": "Computer Science · Engineering · Business",
+  "url": "https://www.wvu.edu",
+  "dl": null,
+  "documents": [],
+  "sources": [
+   {
+    "url": "https://catalog.wvu.edu/undergraduate/collegeofengineeringandmineralresources/lanedepartmentofcomputerscienceand/computer_science/",
+    "title": "WVU catalog: B.S. Computer Science"
+   },
+   {
+    "url": "https://catalog.wvu.edu/undergraduate/collegeofengineeringandmineralresources/lanedepartmentofcomputerscienceand/computer_engineering/",
+    "title": "WVU catalog: Computer Engineering (CS courses)"
+   },
+   {
+    "url": "https://catalog.wvu.edu/undergraduate/collegeofbusinessandeconomics/finance/",
+    "title": "WVU catalog: Finance B.S.B.A. (business core courses)"
+   },
+   {
+    "kind": "cost",
+    "note": "Rough estimate by the AUIBridge team (no official figure found yet)",
+    "totalOnly": false
+   }
+  ],
+  "courses": [
+   {
+    "code": "CS 110",
+    "title": "Introduction to Computer Science",
+    "credits": 4,
+    "syllabus": "Programming fundamentals and problem solving, with a laboratory.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofengineeringandmineralresources/lanedepartmentofcomputerscienceand/computer_science/"
+   },
+   {
+    "code": "CS 111",
+    "title": "Introduction to Data Structures",
+    "credits": 4,
+    "syllabus": "Lists, stacks, queues, trees and their algorithms, with a laboratory.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofengineeringandmineralresources/lanedepartmentofcomputerscienceand/computer_science/"
+   },
+   {
+    "code": "CS 210",
+    "title": "Table and File Structures",
+    "credits": 4,
+    "syllabus": "Organizing and accessing data in tables and files: hashing, indexing and file organization, with a laboratory.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofengineeringandmineralresources/lanedepartmentofcomputerscienceand/computer_science/"
+   },
+   {
+    "code": "CS 310",
+    "title": "Principles of Programming Languages",
+    "credits": 3,
+    "syllabus": "Language concepts and paradigms, syntax and semantics.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofengineeringandmineralresources/lanedepartmentofcomputerscienceand/computer_science/"
+   },
+   {
+    "code": "CS 320",
+    "title": "Analysis of Algorithms",
+    "credits": 3,
+    "syllabus": "Algorithm design techniques and complexity analysis.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofengineeringandmineralresources/lanedepartmentofcomputerscienceand/computer_science/"
+   },
+   {
+    "code": "CS 330",
+    "title": "Introduction to Software Engineering",
+    "credits": 4,
+    "syllabus": "Software process, requirements, design and testing, with a team laboratory.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofengineeringandmineralresources/lanedepartmentofcomputerscienceand/computer_science/"
+   },
+   {
+    "code": "CS 350",
+    "title": "Computer System Concepts",
+    "credits": 3,
+    "syllabus": "Computer organization and how hardware and system software work together.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofengineeringandmineralresources/lanedepartmentofcomputerscienceand/computer_engineering/"
+   },
+   {
+    "code": "CS 450",
+    "title": "Operating Systems Structure",
+    "credits": 4,
+    "syllabus": "Processes, scheduling, synchronization, memory management and file systems.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofengineeringandmineralresources/lanedepartmentofcomputerscienceand/computer_engineering/"
+   },
+   {
+    "code": "ACCT 201",
+    "title": "Principles of Accounting 1",
+    "credits": 3,
+    "syllabus": "Introduction to financial accounting and reporting.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofbusinessandeconomics/finance/"
+   },
+   {
+    "code": "ACCT 202",
+    "title": "Principles of Accounting 2",
+    "credits": 3,
+    "syllabus": "Continuation of accounting principles, including managerial accounting.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofbusinessandeconomics/finance/"
+   },
+   {
+    "code": "ECON 201",
+    "title": "Principles of Microeconomics",
+    "credits": 3,
+    "syllabus": "How consumers and firms make choices in markets.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofbusinessandeconomics/finance/"
+   },
+   {
+    "code": "BCOR 340",
+    "title": "Principles of Finance",
+    "credits": 3,
+    "syllabus": "Basic financial management: time value of money, valuation and financing.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofbusinessandeconomics/finance/"
+   },
+   {
+    "code": "BCOR 350",
+    "title": "Principles of Marketing",
+    "credits": 3,
+    "syllabus": "Basic marketing concepts and the marketing mix.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofbusinessandeconomics/finance/"
+   },
+   {
+    "code": "BCOR 360",
+    "title": "Supply Chain Management",
+    "credits": 3,
+    "syllabus": "Managing the flow of goods from suppliers to customers.",
+    "source_url": "https://catalog.wvu.edu/undergraduate/collegeofbusinessandeconomics/finance/"
+   }
+  ]
+ },
+ {
+  "id": "dayton",
+  "name": "University of Dayton",
+  "initials": "UD",
+  "city": "Dayton",
+  "country": "United States",
+  "region": "North America",
+  "lang": "English",
+  "gpa": null,
+  "cost": [
+   7000,
+   3800,
+   300,
+   1600
+  ],
+  "programs": [
+   "Bilateral"
+  ],
+  "tier": "=",
+  "bx": {
+   "type": "full"
+  },
+  "tile": "#F3E6E1",
+  "focus": "Computer Science · Engineering · Business",
+  "url": "https://udayton.edu",
+  "dl": null,
+  "documents": [],
+  "sources": [
+   {
+    "url": "https://catalog.udayton.edu/allcourses/cps/",
+    "title": "University of Dayton catalog: Computer Science courses"
+   },
+   {
+    "url": "https://udsecure.udayton.edu/artssciences/academics/computerscience/_resources/documents/flowchart-computer-science-2024.pdf",
+    "title": "University of Dayton B.S. Computer Science flowchart"
+   },
+   {
+    "url": "https://catalog.udayton.edu/undergraduate/schoolofbusinessadministration/curriculumoverview/",
+    "title": "University of Dayton SBA curriculum overview"
+   },
+   {
+    "url": "https://catalog.udayton.edu/undergraduate/schoolofbusinessadministration/programsofstudy/accounting/",
+    "title": "University of Dayton catalog: Accounting"
+   },
+   {
+    "url": "https://catalog.udayton.edu/allcourses/mkt/",
+    "title": "University of Dayton catalog: Marketing courses"
+   },
+   {
+    "url": "https://catalog.udayton.edu/undergraduate/collegeofartsandsciences/programsofstudy/psychology/",
+    "title": "University of Dayton catalog: Psychology"
+   },
+   {
+    "url": "https://catalog.udayton.edu/allcourses/cmm/",
+    "title": "University of Dayton catalog: Communication courses"
+   },
+   {
+    "kind": "cost",
+    "note": "Rough estimate by the AUIBridge team (no official figure found yet)",
+    "totalOnly": false
+   }
+  ],
+  "courses": [
+   {
+    "code": "CPS 151",
+    "title": "Algorithms & Programming II",
+    "credits": 4,
+    "syllabus": "Second programming course: algorithms, problem solving and program design.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/collegeofartsandsciences/programsofstudy/computerscience/computerscience.pdf"
+   },
+   {
+    "code": "CPS 250",
+    "title": "Computer Organization and Architecture",
+    "credits": 3,
+    "syllabus": "Machine and assembly language instructions, data representation and computer organization.",
+    "source_url": "https://catalog.udayton.edu/allcourses/cps/"
+   },
+   {
+    "code": "CPS 341",
+    "title": "Discrete Structures",
+    "credits": 3,
+    "syllabus": "Logic, sets, relations, functions, counting and graphs for computing.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/collegeofartsandsciences/programsofstudy/computerscience/computerscience.pdf"
+   },
+   {
+    "code": "CPS 350",
+    "title": "Data Structures & Algorithms",
+    "credits": 3,
+    "syllabus": "Trees, binary and balanced search trees, priority queues and graphs, with algorithm analysis.",
+    "source_url": "https://catalog.udayton.edu/allcourses/cps/"
+   },
+   {
+    "code": "CPS 352",
+    "title": "Concepts & Implementation of Programming Languages",
+    "credits": 3,
+    "syllabus": "Programming language concepts and how languages are implemented.",
+    "source_url": "https://udsecure.udayton.edu/artssciences/academics/computerscience/_resources/documents/flowchart-computer-science-2024.pdf"
+   },
+   {
+    "code": "CPS 356",
+    "title": "Operating Systems",
+    "credits": 3,
+    "syllabus": "Processes, scheduling, concurrency, memory management and file systems.",
+    "source_url": "https://udsecure.udayton.edu/artssciences/academics/computerscience/_resources/documents/flowchart-computer-science-2024.pdf"
+   },
+   {
+    "code": "CPS 430",
+    "title": "Database Management Systems",
+    "credits": 3,
+    "syllabus": "Relational databases, data modeling, SQL and database design.",
+    "source_url": "https://catalog.udayton.edu/allcourses/cps/"
+   },
+   {
+    "code": "CPS 470",
+    "title": "Computer Networks & Security",
+    "credits": 3,
+    "syllabus": "Computer network architecture and protocols, and network security.",
+    "source_url": "https://udsecure.udayton.edu/artssciences/academics/computerscience/_resources/documents/flowchart-computer-science-2024.pdf"
+   },
+   {
+    "code": "CPS 242",
+    "title": "Web Application Development",
+    "credits": 3,
+    "syllabus": "Markup and scripting languages, dynamic web pages, server side technologies and database access.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/collegeofartsandsciences/programsofstudy/computerscience/computerscience.pdf"
+   },
+   {
+    "code": "CPS 310",
+    "title": "Systems Analysis",
+    "credits": 3,
+    "syllabus": "Analyzing and designing information systems.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/collegeofartsandsciences/programsofstudy/computerscience/computerscience.pdf"
+   },
+   {
+    "code": "ACC 201",
+    "title": "Accounting Information for Business Decisions I",
+    "credits": 3,
+    "syllabus": "Using accounting information to make business decisions.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/schoolofbusinessadministration/programsofstudy/accounting/"
+   },
+   {
+    "code": "ACC 207",
+    "title": "Introduction to Financial Accounting",
+    "credits": 3,
+    "syllabus": "Recording transactions and preparing financial statements.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/schoolofbusinessadministration/programsofstudy/accounting/"
+   },
+   {
+    "code": "FIN 301",
+    "title": "Introduction to Financial Management",
+    "credits": 3,
+    "syllabus": "Basic financial management: valuation, risk and financing decisions.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/schoolofbusinessadministration/curriculumoverview/"
+   },
+   {
+    "code": "MGT 301",
+    "title": "Organizational Behavior",
+    "credits": 3,
+    "syllabus": "How individuals and groups behave in organizations.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/schoolofbusinessadministration/curriculumoverview/"
+   },
+   {
+    "code": "MKT 301",
+    "title": "Principles of Marketing",
+    "credits": 3,
+    "syllabus": "Basic marketing concepts and strategy.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/schoolofbusinessadministration/programsofstudy/accounting/"
+   },
+   {
+    "code": "MKT 350",
+    "title": "Digital Marketing",
+    "credits": 3,
+    "syllabus": "Marketing through digital and online channels.",
+    "source_url": "https://catalog.udayton.edu/allcourses/mkt/"
+   },
+   {
+    "code": "MIS 301",
+    "title": "Information Systems in Organizations",
+    "credits": 3,
+    "syllabus": "How organizations use information systems.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/schoolofbusinessadministration/programsofstudy/accounting/"
+   },
+   {
+    "code": "OPS 301",
+    "title": "Survey of Operations & Supply Management",
+    "credits": 3,
+    "syllabus": "Managing operations and supply chains.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/schoolofbusinessadministration/programsofstudy/accounting/"
+   },
+   {
+    "code": "PSY 101",
+    "title": "Introductory Psychology",
+    "credits": 3,
+    "syllabus": "Introduction to the main areas of psychology.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/collegeofartsandsciences/programsofstudy/psychology/"
+   },
+   {
+    "code": "PSY 341",
+    "title": "Social Psychology",
+    "credits": 3,
+    "syllabus": "How people think about, influence and relate to others.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/collegeofartsandsciences/programsofstudy/psychology/"
+   },
+   {
+    "code": "PSY 361",
+    "title": "Personality",
+    "credits": 3,
+    "syllabus": "Theories and research on personality.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/collegeofartsandsciences/programsofstudy/psychology/"
+   },
+   {
+    "code": "PSY 363",
+    "title": "Abnormal Psychology",
+    "credits": 3,
+    "syllabus": "Psychological disorders, their causes and treatment.",
+    "source_url": "https://catalog.udayton.edu/undergraduate/collegeofartsandsciences/programsofstudy/psychology/"
+   },
+   {
+    "code": "CMM 100",
+    "title": "Principles of Oral Communication",
+    "credits": 3,
+    "syllabus": "Communication and democratic life: dialogue, debate and public speaking.",
+    "source_url": "https://catalog.udayton.edu/allcourses/cmm/"
+   },
+   {
+    "code": "CMM 201",
+    "title": "Foundations of Mass Communication",
+    "credits": 3,
+    "syllabus": "How mass media work and their effects on society.",
+    "source_url": "https://catalog.udayton.edu/allcourses/cmm/"
+   },
+   {
+    "code": "CMM 321",
+    "title": "Small Group Communication",
+    "credits": 3,
+    "syllabus": "How small groups communicate and make decisions.",
+    "source_url": "https://catalog.udayton.edu/allcourses/cmm/"
+   }
+  ]
+ },
+ {
+  "id": "lakehead",
+  "name": "Lakehead University",
+  "initials": "LU",
+  "city": "Thunder Bay",
+  "country": "Canada",
+  "region": "North America",
+  "lang": "English",
+  "gpa": null,
+  "cost": [
+   5950,
+   3800,
+   450,
+   1600
+  ],
+  "programs": [
+   "Bilateral"
+  ],
+  "tier": "=",
+  "bx": {
+   "type": "full"
+  },
+  "tile": "#E7EEE2",
+  "focus": "Computer Science · Engineering · Business",
+  "url": "https://www.lakeheadu.ca",
+  "dl": null,
+  "documents": [],
+  "sources": [
+   {
+    "url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines",
+    "title": "Lakehead University Computer Science course outlines"
+   },
+   {
+    "kind": "cost",
+    "note": "Rough estimate by the AUIBridge team (no official figure found yet)",
+    "totalOnly": false
+   }
+  ],
+  "courses": [
+   {
+    "code": "COMP 1141",
+    "title": "Computer Programming 1",
+    "credits": null,
+    "syllabus": "First programming course: basic programming concepts and problem solving.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   },
+   {
+    "code": "COMP 1431",
+    "title": "Computer Programming 2",
+    "credits": null,
+    "syllabus": "Second programming course: more advanced programming and program design.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   },
+   {
+    "code": "COMP 2412",
+    "title": "Data Structures",
+    "credits": null,
+    "syllabus": "Fundamental data structures and their algorithms.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   },
+   {
+    "code": "COMP 2430",
+    "title": "Mobile Computing Technologies",
+    "credits": null,
+    "syllabus": "Technologies and development for mobile devices.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   },
+   {
+    "code": "COMP 2453",
+    "title": "Introduction to Computer Architecture",
+    "credits": null,
+    "syllabus": "Computer organization, data representation and processor design.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   },
+   {
+    "code": "COMP 2477",
+    "title": "Object Oriented Programming",
+    "credits": null,
+    "syllabus": "Classes, inheritance, polymorphism and object-oriented design.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   },
+   {
+    "code": "COMP 3415",
+    "title": "Software Engineering",
+    "credits": null,
+    "syllabus": "Software process, requirements, design and testing.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   },
+   {
+    "code": "COMP 3473",
+    "title": "Operating Systems",
+    "credits": null,
+    "syllabus": "Processes, scheduling, synchronization, memory and file systems.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   },
+   {
+    "code": "COMP 4411",
+    "title": "Programming Languages",
+    "credits": null,
+    "syllabus": "Programming language concepts and paradigms.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   },
+   {
+    "code": "COMP 4311",
+    "title": "Big Data",
+    "credits": null,
+    "syllabus": "Storing and analyzing very large data sets.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   },
+   {
+    "code": "COMP 4312",
+    "title": "Cloud Computing",
+    "credits": null,
+    "syllabus": "Cloud architectures, services and deployment.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   },
+   {
+    "code": "COMP 4453",
+    "title": "Computer Networks and Distributed Systems",
+    "credits": null,
+    "syllabus": "Network protocols and distributed systems.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   },
+   {
+    "code": "COMP 4476",
+    "title": "Cryptography",
+    "credits": null,
+    "syllabus": "Encryption, cryptographic protocols and security.",
+    "source_url": "https://www.lakeheadu.ca/programs/departments/computer-science/course-outlines"
+   }
+  ]
+ },
+ {
+  "id": "rollins",
+  "name": "Rollins College",
+  "initials": "RC",
+  "city": "Winter Park",
+  "country": "United States",
+  "region": "North America",
+  "lang": "English",
+  "gpa": null,
+  "cost": [
+   10250,
+   4300,
+   550,
+   1950
+  ],
+  "programs": [
+   "Bilateral"
+  ],
+  "tier": "=",
+  "bx": {
+   "type": "full"
+  },
+  "tile": "#F5ECE0",
+  "focus": "Computer Science · Business · Liberal arts",
+  "url": "https://www.rollins.edu",
+  "dl": null,
+  "documents": [],
+  "sources": [
+   {
+    "url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/2021-22 Major Minor Maps_PDFs/Computer Science Major - Rollins College - Acalog ACMS™.pdf",
+    "title": "Rollins College Computer Science major map 2021-22"
+   },
+   {
+    "url": "https://rpublic.rollins.edu/sites/ASCPS/Shared%20Documents/Major-Minor%20Maps/Computer%20Science%20Major%20-%20Rollins%20College%20-%20Acalog%20ACMS™.pdf",
+    "title": "Rollins College Computer Science major map"
+   },
+   {
+    "url": "https://issuu.com/rollinscollege/docs/eveningundergraduatecatalog/107",
+    "title": "Rollins catalog: course descriptions"
+   },
+   {
+    "url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/Business Management Minor - Rollins College - Acalog ACMS™.pdf",
+    "title": "Rollins College Business Management minor map"
+   },
+   {
+    "url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/Business Management Major - Rollins College - Acalog ACMS™.pdf",
+    "title": "Rollins College Business Management major map"
+   },
+   {
+    "url": "https://rpublic.rollins.edu/sites/ASCPS/Shared%20Documents/Major-Minor%20Maps/Economics%20Major%20-%20Rollins%20College%20-%20Acalog%20ACMS™.pdf",
+    "title": "Rollins College Economics major map"
+   },
+   {
+    "url": "https://rpublic.rollins.edu/sites/PriorSchedules/Undergraduate/2017%20Spring.pdf",
+    "title": "Rollins College course schedule (Spring 2017)"
+   },
+   {
+    "kind": "cost",
+    "note": "Rough estimate by the AUIBridge team (no official figure found yet)",
+    "totalOnly": false
+   }
+  ],
+  "courses": [
+   {
+    "code": "CMS 120",
+    "title": "Introduction to Computer Science",
+    "credits": null,
+    "syllabus": "Fundamental programming concepts and problem solving, with a lab.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/2021-22 Major Minor Maps_PDFs/Computer Science Major - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "CMS 121",
+    "title": "Programming and Software Development",
+    "credits": null,
+    "syllabus": "Programming and software development practices.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/2021-22 Major Minor Maps_PDFs/Computer Science Major - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "CMS 230",
+    "title": "Computer Organization and Architecture",
+    "credits": null,
+    "syllabus": "Data representation, processor organization and the hardware/software interface.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/2021-22 Major Minor Maps_PDFs/Computer Science Major - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "CMS 250",
+    "title": "Data Structures and Algorithms",
+    "credits": null,
+    "syllabus": "Fundamental data structures and algorithms and their analysis.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/2021-22 Major Minor Maps_PDFs/Computer Science Major - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "CMS 270",
+    "title": "Object-Oriented Design and Development",
+    "credits": null,
+    "syllabus": "Object-oriented design and software development.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/2021-22 Major Minor Maps_PDFs/Computer Science Major - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "CMS 330",
+    "title": "System Software Principles",
+    "credits": null,
+    "syllabus": "System software: operating system concepts, processes and memory.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared%20Documents/Major-Minor%20Maps/Computer%20Science%20Major%20-%20Rollins%20College%20-%20Acalog%20ACMS™.pdf"
+   },
+   {
+    "code": "CMS 341",
+    "title": "Mobile App Development",
+    "credits": null,
+    "syllabus": "Designing and building mobile applications.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared%20Documents/Major-Minor%20Maps/Computer%20Science%20Major%20-%20Rollins%20College%20-%20Acalog%20ACMS™.pdf"
+   },
+   {
+    "code": "CMS 352",
+    "title": "Web Application Development",
+    "credits": null,
+    "syllabus": "Building web applications, front end and back end.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared%20Documents/Major-Minor%20Maps/Computer%20Science%20Major%20-%20Rollins%20College%20-%20Acalog%20ACMS™.pdf"
+   },
+   {
+    "code": "CMS 375",
+    "title": "Database Design and Development",
+    "credits": null,
+    "syllabus": "Relational database design, SQL, data integrity, normalization, transaction processing and distributed databases.",
+    "source_url": "https://issuu.com/rollinscollege/docs/eveningundergraduatecatalog/107"
+   },
+   {
+    "code": "CMS 450",
+    "title": "Computer Networks",
+    "credits": null,
+    "syllabus": "Data transmission, LAN architectures, network protocols, internetworking, distributed systems and network security.",
+    "source_url": "https://issuu.com/rollinscollege/docs/eveningundergraduatecatalog/107"
+   },
+   {
+    "code": "MGT 101",
+    "title": "Introduction to Responsible Business Management",
+    "credits": null,
+    "syllabus": "Introduction to business and responsible management.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/Business Management Minor - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "BUS 230",
+    "title": "Financial and Managerial Accounting",
+    "credits": null,
+    "syllabus": "Financial and managerial accounting basics.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/Business Management Minor - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "BUS 233",
+    "title": "Micro and Macro Economics",
+    "credits": null,
+    "syllabus": "Principles of microeconomics and macroeconomics for business.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/Business Management Minor - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "BUS 236",
+    "title": "Statistics for Business",
+    "credits": null,
+    "syllabus": "Statistics applied to business decisions.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/Business Management Minor - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "BUS 245",
+    "title": "International Organizational Behavior",
+    "credits": null,
+    "syllabus": "Behavior of people and groups in organizations across cultures.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/Business Management Minor - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "MGT 320",
+    "title": "Entrepreneurial and Corporate Finance",
+    "credits": null,
+    "syllabus": "Financing decisions for new ventures and established firms.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/Business Management Minor - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "MGT 330",
+    "title": "Entrepreneurial Marketing",
+    "credits": null,
+    "syllabus": "Marketing strategy for new and growing businesses.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/Business Management Minor - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "MGT 342",
+    "title": "Human Resource Management",
+    "credits": null,
+    "syllabus": "Recruiting, developing and managing employees.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/Business Management Major - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "MGT 350",
+    "title": "Supply Chain Management",
+    "credits": null,
+    "syllabus": "Managing the flow of goods and services from suppliers to customers.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared Documents/Major-Minor Maps/Business Management Major - Rollins College - Acalog ACMS™.pdf"
+   },
+   {
+    "code": "ECO 202",
+    "title": "Introduction to Economics in Historical Perspective",
+    "credits": null,
+    "syllabus": "How economic ideas and systems developed over time.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared%20Documents/Major-Minor%20Maps/Economics%20Major%20-%20Rollins%20College%20-%20Acalog%20ACMS™.pdf"
+   },
+   {
+    "code": "ECO 203",
+    "title": "Principles of Micro and Macroeconomics",
+    "credits": null,
+    "syllabus": "Markets, prices, national income and economic policy.",
+    "source_url": "https://rpublic.rollins.edu/sites/ASCPS/Shared%20Documents/Major-Minor%20Maps/Economics%20Major%20-%20Rollins%20College%20-%20Acalog%20ACMS™.pdf"
+   },
+   {
+    "code": "COM 210",
+    "title": "Public Speaking",
+    "credits": null,
+    "syllabus": "Preparing and delivering speeches.",
+    "source_url": "https://rpublic.rollins.edu/sites/PriorSchedules/Undergraduate/2017%20Spring.pdf"
+   },
+   {
+    "code": "PSY 211",
+    "title": "Social Psychology",
+    "credits": null,
+    "syllabus": "How people think about, influence and relate to others.",
+    "source_url": "https://rpublic.rollins.edu/sites/PriorSchedules/Undergraduate/2017%20Spring.pdf"
+   }
+  ]
+ },
+ {
+  "id": "willamette",
+  "name": "Willamette University",
+  "initials": "WU",
+  "city": "Salem",
+  "country": "United States",
+  "region": "North America",
+  "lang": "English",
+  "gpa": null,
+  "cost": [
+   8100,
+   3800,
+   450,
+   1600
+  ],
+  "programs": [
+   "Bilateral"
+  ],
+  "tier": "=",
+  "bx": {
+   "type": "full"
+  },
+  "tile": "#E8E4F3",
+  "focus": "Computer Science · Data Science · Liberal arts",
+  "url": "https://willamette.edu",
+  "dl": null,
+  "documents": [],
+  "sources": [
+   {
+    "url": "https://willamette.edu/academics/college/computer-science/requirements.html",
+    "title": "Willamette University Computer Science requirements"
+   },
+   {
+    "url": "https://www.willamette.edu/cla/catalog/disciplines/a-d/cs/index.php",
+    "title": "Willamette catalog: Computer Science"
+   },
+   {
+    "url": "https://catalog.willamette.edu/disciplines/e-h/econ/index.php",
+    "title": "Willamette catalog: Economics"
+   },
+   {
+    "url": "https://willamette.edu/academics/college/economics/courses",
+    "title": "Willamette Economics courses"
+   },
+   {
+    "url": "https://willamette.edu/academics/college/psychology/courses",
+    "title": "Willamette Psychology courses"
+   },
+   {
+    "kind": "cost",
+    "note": "Rough estimate by the AUIBridge team (no official figure found yet)",
+    "totalOnly": false
+   }
+  ],
+  "courses": [
+   {
+    "code": "CS 151",
+    "title": "Introduction to Programming with Python",
+    "credits": 4,
+    "syllabus": "Programming fundamentals in Python.",
+    "source_url": "https://willamette.edu/academics/college/computer-science/requirements.html"
+   },
+   {
+    "code": "CS 152",
+    "title": "Data Structures",
+    "credits": 4,
+    "syllabus": "Fundamental data structures and their implementation.",
+    "source_url": "https://willamette.edu/academics/college/computer-science/requirements.html"
+   },
+   {
+    "code": "CS 261",
+    "title": "Software Development",
+    "credits": 4,
+    "syllabus": "Developing software in teams: design, tools and testing.",
+    "source_url": "https://willamette.edu/academics/college/computer-science/requirements.html"
+   },
+   {
+    "code": "CS 262",
+    "title": "Web Development",
+    "credits": 4,
+    "syllabus": "Building web applications.",
+    "source_url": "https://willamette.edu/academics/college/computer-science/requirements.html"
+   },
+   {
+    "code": "CS 263",
+    "title": "Mobile Development",
+    "credits": 4,
+    "syllabus": "Building mobile applications.",
+    "source_url": "https://willamette.edu/academics/college/computer-science/requirements.html"
+   },
+   {
+    "code": "CS 271",
+    "title": "Networks and Systems",
+    "credits": 4,
+    "syllabus": "Systems programming in C and assembly, computer architecture and networks.",
+    "source_url": "https://willamette.edu/academics/college/computer-science/requirements.html"
+   },
+   {
+    "code": "CS 351",
+    "title": "Analysis of Algorithms",
+    "credits": 4,
+    "syllabus": "Algorithm design techniques and complexity analysis.",
+    "source_url": "https://willamette.edu/academics/college/computer-science/requirements.html"
+   },
+   {
+    "code": "DATA 351",
+    "title": "Data Management with SQL",
+    "credits": 4,
+    "syllabus": "Relational databases and SQL.",
+    "source_url": "https://willamette.edu/academics/college/computer-science/requirements.html"
+   },
+   {
+    "code": "CS 371",
+    "title": "Advanced Systems Computing",
+    "credits": 4,
+    "syllabus": "Advanced topics in computer systems.",
+    "source_url": "https://willamette.edu/academics/college/computer-science/requirements.html"
+   },
+   {
+    "code": "ECON 115",
+    "title": "Production, Distribution, and Power in Contemporary Economics",
+    "credits": 4,
+    "syllabus": "Introduction to economics: how goods are produced and distributed, and who holds economic power.",
+    "source_url": "https://catalog.willamette.edu/disciplines/e-h/econ/index.php"
+   },
+   {
+    "code": "ECON 232",
+    "title": "History of Economic Inquiry",
+    "credits": 4,
+    "syllabus": "How economic thought developed over time.",
+    "source_url": "https://catalog.willamette.edu/disciplines/e-h/econ/index.php"
+   },
+   {
+    "code": "ECON 363",
+    "title": "Microeconomic Theory",
+    "credits": 4,
+    "syllabus": "Consumer and firm behavior, markets and prices.",
+    "source_url": "https://catalog.willamette.edu/disciplines/e-h/econ/index.php"
+   },
+   {
+    "code": "ECON 364",
+    "title": "Macroeconomic Theory",
+    "credits": 4,
+    "syllabus": "National income, inflation, unemployment and economic policy.",
+    "source_url": "https://catalog.willamette.edu/disciplines/e-h/econ/index.php"
+   },
+   {
+    "code": "ECON 325",
+    "title": "Money, Banking, & Crises",
+    "credits": 4,
+    "syllabus": "How money and banks work, and why financial crises happen.",
+    "source_url": "https://willamette.edu/academics/college/economics/courses"
+   },
+   {
+    "code": "ECON 345",
+    "title": "Environmental Economics",
+    "credits": 4,
+    "syllabus": "Using economics to understand and solve environmental problems.",
+    "source_url": "https://willamette.edu/academics/college/economics/courses"
+   },
+   {
+    "code": "PSYC 210",
+    "title": "Introduction to Psychology",
+    "credits": 4,
+    "syllabus": "Introduction to the main areas of psychology.",
+    "source_url": "https://willamette.edu/academics/college/psychology/requirements"
+   },
+   {
+    "code": "PSYC 252W",
+    "title": "Research Methods and Analysis I",
+    "credits": 4,
+    "syllabus": "Research design and data analysis in psychology.",
+    "source_url": "https://willamette.edu/academics/college/psychology/requirements"
+   },
+   {
+    "code": "PSYC 330",
+    "title": "Developmental Psychology: Lifespan",
+    "credits": 4,
+    "syllabus": "Human development from birth to old age.",
+    "source_url": "https://willamette.edu/academics/college/psychology/courses"
+   }
+  ]
+ }
+]

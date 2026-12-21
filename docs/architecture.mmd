@@ -1,0 +1,35 @@
+flowchart LR
+    subgraph Client["Presentation tier: React SPA (client/)"]
+        V["JourneyView.jsx + panels<br/>Student journey (7 steps),<br/>Coordinator and OIP screens,<br/>university editor, staff accounts"]
+        H["useJourney.js<br/>screen logic"]
+        A["api.js<br/>fetch + JWT"]
+        V --> H --> A
+    end
+
+    subgraph Server["Application tier: Express REST API (server/)"]
+        MW["Middleware<br/>requireAuth, requireRole"]
+        R1["/api/auth"]
+        R2["/api/universities<br/>/api/aui-courses<br/>/api/journey"]
+        R3["/api/match"]
+        R4["/api/equivalences"]
+        R5["/api/questions"]
+        R6["/api/oip<br/>/api/notifications"]
+        AIS["AI service<br/>services/ai.js"]
+        DBM["Data access<br/>db.js, pg pool"]
+        MW --> R1 & R2 & R3 & R4 & R5 & R6
+        R3 --> AIS
+        R5 --> AIS
+        R6 --> AIS
+        R1 & R2 & R3 & R4 & R5 & R6 --> DBM
+    end
+
+    subgraph Data["Data tier"]
+        PG[("PostgreSQL on Neon<br/>users, universities, host_courses,<br/>aui_courses, equivalences, journeys,<br/>questions, faq, notifications")]
+    end
+
+    EXT[["Gemini API or Claude API<br/>(with web search)"]]
+
+    A -->|HTTPS / JSON| MW
+    DBM -->|SQL| PG
+    AIS -->|HTTPS| EXT
+    AIS -.->|fallback if no key or error| KW["Keyword matcher"]

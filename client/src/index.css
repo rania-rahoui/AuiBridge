@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+body { margin: 0; font-family: 'DM Sans', sans-serif; color: #1A1A1A; background: #F7F7F4; }
+a { color: #1E4D36; }
+a:hover { color: #163A29; }
+button, input, select, textarea { font-family: inherit; }
+button { cursor: pointer; }
+button:disabled { opacity: 0.6; cursor: wait; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #CFE3D6; border-color: #1E4D36; }
