@@ -4,7 +4,7 @@ AUIBridge helps Al Akhawayn University (AUI) students plan an exchange semester,
 
 CSC 3324 Software Engineering, Fall 2026. The interface follows the team's "Journey" prototype from the HCI & UX/UI Winter Intensive.
 
-**Live app:** _add the Render link here_
+**Live app:** [_add the Render link here_](https://auibridge.onrender.com)
 
 ![Architecture diagram](docs/architecture.png)
 
