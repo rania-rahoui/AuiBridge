@@ -10,6 +10,8 @@ export default function Login() {
   const [form, setForm] = useState({ name: '', email: '', password: '' });
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
+
   const set = (k) => (e) => setForm({ ...form, [k]: e.target.value });
 
   const submit = async (e) => {
@@ -40,8 +42,40 @@ export default function Login() {
           {mode === 'register' && (
             <label style={label}>Full name<input style={input} value={form.name} onChange={set('name')} required /></label>
           )}
+
           <label style={label}>AUI email<input style={input} type="email" value={form.email} onChange={set('email')} placeholder="name@aui.ma" required /></label>
-          <label style={label}>Password<input style={input} type="password" value={form.password} onChange={set('password')} minLength={6} required /></label>
+
+          <div style={label}>
+            <label htmlFor="password">Password</label>
+            <div style={{ position: 'relative' }}>
+              <input
+                id="password"
+                style={{ ...input, paddingRight: 70 }}
+                type={showPassword ? 'text' : 'password'}
+                value={form.password}
+                onChange={set('password')}
+                minLength={6}
+                required
+              />
+              <button
+                type="button"
+                onClick={() => setShowPassword(!showPassword)}
+                aria-label={showPassword ? 'Hide password' : 'Show password'}
+                style={{
+                  position: 'absolute',
+                  right: 12,
+                  top: '50%',
+                  transform: 'translateY(-50%)',
+                  border: 0,
+                  background: 'none',
+                  color: '#1E4D36',
+                  cursor: 'pointer'
+                }}
+              >
+                {showPassword ? 'Hide' : 'Show'}
+              </button>
+            </div>
+          </div>
 
           {error && <div role="alert" style={{ padding: '12px 14px', borderRadius: 10, background: '#FBE2E0', color: '#8A1C14', fontSize: 14 }}>{error}</div>}
 
@@ -51,9 +85,9 @@ export default function Login() {
 
           <div style={{ fontSize: 14, color: '#5F6368', textAlign: 'center' }}>
             {mode === 'login' ? (
-              <>New student? <button type="button" onClick={() => { setMode('register'); setError(''); setForm({ name: '', email: '', password: '' }); }} style={{ border: 0, background: 'none', color: '#1E4D36', textDecoration: 'underline', fontSize: 14, padding: 0 }}>Create an account</button></>
+              <>New student? <button type="button" onClick={() => { setMode('register'); setError(''); setShowPassword(false); setForm({ name: '', email: '', password: '' }); }} style={{ border: 0, background: 'none', color: '#1E4D36', textDecoration: 'underline', fontSize: 14, padding: 0 }}>Create an account</button></>
             ) : (
-              <>Already have an account? <button type="button" onClick={() => { setMode('login'); setError(''); }} style={{ border: 0, background: 'none', color: '#1E4D36', textDecoration: 'underline', fontSize: 14, padding: 0 }}>Log in</button></>
+              <>Already have an account? <button type="button" onClick={() => { setMode('login'); setError(''); setShowPassword(false); }} style={{ border: 0, background: 'none', color: '#1E4D36', textDecoration: 'underline', fontSize: 14, padding: 0 }}>Log in</button></>
             )}
           </div>
         </form>
