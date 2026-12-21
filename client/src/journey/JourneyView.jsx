@@ -213,7 +213,11 @@ export default function JourneyView({ v }) {
 <div style={css(`font-size: 19px; font-weight: 600; margin-bottom: 8px`)}>Deadlines</div>
 <div style={css(`font-size: 13px; color: #5F6368; line-height: 1.5`)}>For {v.sem}, based on each university's latest published dates. They can change every year, so check the official page before applying.</div>
 {(v.deadlines || []).some((d) => d.t && d.when !== 'Passed') && (
-  <button type="button" onClick={() => downloadDeadlines(v.deadlines)}>
+  <button
+    type="button"
+    onClick={() => downloadDeadlines(v.deadlines)}
+    style={css(`align-self: flex-start; height: 40px; padding: 0 14px; margin: 10px 0 4px; border-radius: 8px; border: 1px solid #D6D6D0; background: #FFFFFF; color: #1E4D36; font-size: 14px; font-weight: 600; cursor: pointer`)}
+  >
     Add deadlines to my calendar
   </button>
 )}
