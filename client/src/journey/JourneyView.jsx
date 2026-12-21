@@ -6,6 +6,7 @@ import UniversityEditor from './UniversityEditor.jsx';
 import StaffPanel from './StaffPanel.jsx';
 import StudentsPanel from './StudentsPanel.jsx';
 import AuiCoursesPanel from './AuiCoursesPanel.jsx';
+import { downloadDeadlines } from './calendar.js';
 
 export default function JourneyView({ v }) {
   // Go back to the top of the page when the screen changes
@@ -211,6 +212,15 @@ export default function JourneyView({ v }) {
 <section style={css(`flex: 1 1 320px; background: #FFFFFF; border: 1px solid #E5E5E0; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 4px`)}>
 <div style={css(`font-size: 19px; font-weight: 600; margin-bottom: 8px`)}>Deadlines</div>
 <div style={css(`font-size: 13px; color: #5F6368; line-height: 1.5`)}>For {v.sem}, based on each university's latest published dates. They can change every year, so check the official page before applying.</div>
+{(v.deadlines || []).some((d) => d.t && d.when !== 'Passed') && (
+  <button
+    type="button"
+    onClick={() => downloadDeadlines(v.deadlines)}
+    style={css(`align-self: flex-start; height: 40px; padding: 0 14px; margin: 10px 0 4px; border-radius: 8px; border: 1px solid #D6D6D0; background: #FFFFFF; color: #1E4D36; font-size: 14px; font-weight: 600; cursor: pointer`)}
+  >
+    Add deadlines to my calendar
+  </button>
+)}
 {(v.deadlines || []).map((item, item_i) => (<Fragment key={item_i}><div style={css(`display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #F0F0EC`)}><div style={css(`width: 118px; flex: none`)}><div style={css(`font-size: 14px; font-weight: 600; color: ${item.dc}`)}>{item.date}</div><div style={css(`font-size: 12px; color: ${item.dc}; margin-top: 2px`)}>{item.when}</div></div><div><div style={css(`font-size: 15px`)}>{item.name}</div><div style={css(`font-size: 12px; color: #5F6368; margin-top: 3px`)}>Source: {item.source}</div></div></div></Fragment>))}
 </section>
 <section style={css(`flex: 1.3 1 400px; background: #FFFFFF; border: 1px solid #E5E5E0; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px`)}>
