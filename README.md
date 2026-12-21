@@ -169,6 +169,20 @@ Students register in the app with an `@aui.ma` email. These staff accounts are c
 - `coordinator.sba@aui.ma`
 - `coordinator.shss@aui.ma`
 
+## How to test the app
+
+Open https://auibridge.onrender.com (the first load can take about a minute). The staff password is given in the project report.
+
+1. **Student:** click "Create an account" and sign up with any @aui.ma email (for example test.student@aui.ma). Choose the major Computer Science.
+2. **Discover and compare:** shortlist 2 universities (for example University of Texas at Austin and Universidad Carlos III de Madrid), then compare them and choose one.
+3. **Course matching:** add 2 or 3 AUI courses (for example CSC 3326 and CSC 3351) and run the matching. Send one match to the coordinator. If a course says "Can't compare", click "Propose a course" in Review and approval.
+4. **Roadmap:** check the deadlines and documents, and click "Add deadlines to my calendar".
+5. **Coordinator:** log out and log in as coordinator.sse@aui.ma. Open the request, compare both syllabi and approve or reject it with a comment.
+6. **Student again:** log back in as the student and check the notification and the decision.
+7. **OIP:** log in as oip@aui.ma. Open "Student progress" and search for the student, answer questions in "Student questions", and open "Partner universities" to see or edit a university.
+
+More detailed test cases are in [docs/TESTING.md](docs/TESTING.md).
+
 ## API overview
 
 | Method | Endpoint | Access | Purpose |
