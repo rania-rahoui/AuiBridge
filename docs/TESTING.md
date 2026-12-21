@@ -1,63 +1,64 @@
-# AUIBridge - Manual Testing Checklist
+# AUIBridge - Manual Testing Guide
 
-## Objective
+## 1. Purpose
 
-This document provides manual test cases to verify
-the functionality and usability of AUIBridge.
+This guide describes how to verify the functionality,
+usability and reliability of the AUIBridge platform.
 
-## 1. Authentication Tests
+## 2. Authentication Testing
 
-| ID | Test case | Expected result | Status |
-|---|---|---|---|
-| AUTH-01 | Enter valid login credentials | User logs in successfully | Pending |
-| AUTH-02 | Enter incorrect credentials | Error message is displayed | Pending |
-| AUTH-03 | Submit an empty form | Required field validation appears | Pending |
-| AUTH-04 | Enter an invalid email format | Email validation appears | Pending |
-| AUTH-05 | Enter a password | Password is hidden by default | Pending |
-| AUTH-06 | Click Show password | Password becomes visible | Pending |
-| AUTH-07 | Click Hide password | Password becomes hidden | Pending |
-| AUTH-08 | Switch to registration mode | Password visibility resets | Pending |
-| AUTH-09 | Click Show or Hide | Form is not submitted | Pending |
+| ID | Test case | Expected result |
+|---|---|---|
+| AUTH-01 | Enter valid credentials | Successful login |
+| AUTH-02 | Enter incorrect credentials | Error message appears |
+| AUTH-03 | Submit an empty form | Required field validation appears |
+| AUTH-04 | Enter an invalid email | Email validation appears |
+| AUTH-05 | Enter a password | Password is hidden by default |
+| AUTH-06 | Click Show | Password becomes visible |
+| AUTH-07 | Click Hide | Password becomes hidden |
+| AUTH-08 | Switch between login and registration | Password visibility resets |
+| AUTH-09 | Click Show or Hide | Form is not submitted |
 
-## 2. Student Search Tests
+## 3. Student Search Testing
 
-| ID | Test case | Expected result | Status |
-|---|---|---|---|
-| SEARCH-01 | Open student management | All students are displayed | Pending |
-| SEARCH-02 | Search by student name | Matching students appear | Pending |
-| SEARCH-03 | Search by email | Matching students appear | Pending |
-| SEARCH-04 | Search by major | Matching students appear | Pending |
-| SEARCH-05 | Search by destination | Matching students appear | Pending |
-| SEARCH-06 | Search using uppercase letters | Search remains case-insensitive | Pending |
-| SEARCH-07 | Search for an unknown student | No results message appears | Pending |
-| SEARCH-08 | Click Clear | Full student list is restored | Pending |
-| SEARCH-09 | Filter the student list | Results counter updates correctly | Pending |
-| SEARCH-10 | Search when a student has no destination | Search works without crashing | Pending |
+| ID | Test case | Expected result |
+|---|---|---|
+| SEARCH-01 | Open student management | All students are displayed |
+| SEARCH-02 | Search by name | Matching students appear |
+| SEARCH-03 | Search by email | Matching students appear |
+| SEARCH-04 | Search by major | Matching students appear |
+| SEARCH-05 | Search by destination | Matching students appear |
+| SEARCH-06 | Search using uppercase letters | Search remains case-insensitive |
+| SEARCH-07 | Search for an unknown student | No results message appears |
+| SEARCH-08 | Click Clear | All students are displayed again |
+| SEARCH-09 | Enter a search query | Results counter updates |
+| SEARCH-10 | Search students with missing destinations | Search works without errors |
 
-## 3. Compatibility Tests
+## 4. Usability and Compatibility
 
-- Verify the interface on desktop.
-- Verify the interface on mobile.
+- Verify the interface on mobile and desktop.
+- Check that buttons are clearly labeled.
 - Verify keyboard navigation.
-- Verify that existing features still work.
+- Check that error messages are understandable.
+- Verify that existing functionality is preserved.
 
-## 4. Bug Reporting
+## 5. Bug Reporting
 
-When a bug is identified, record:
+Each reported bug should include:
 
 - Bug title
 - Steps to reproduce
-- Expected result
-- Actual result
-- Screenshot, if available
-- Priority
+- Expected behavior
+- Actual behavior
+- Screenshot when applicable
+- Priority level
 
-## 5. Definition of Done
+## 6. Definition of Done
 
-A feature is considered complete when:
+A feature is ready for integration when:
 
-- The implementation is finished.
-- Relevant test cases pass.
-- No known critical bugs remain.
-- The code has been reviewed.
-- The pull request has been approved.
+- Implementation is complete.
+- Relevant test cases are verified.
+- No critical bugs remain.
+- Code has been reviewed.
+- Pull request has been approved.
